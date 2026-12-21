@@ -1,11 +1,9 @@
-First public version.
+Sharper recordings.
 
-- Screenshots of an area, a window (with its shadow) or the whole screen, from one shortcut
-- Editor with arrows, shapes, text, numbered steps, blur, pixelate, crop and backgrounds
-- One-click hiding of emails, phone numbers, card numbers and keys
-- Screen recording to MP4, with trim and GIF export
-- Scrolling capture
-- Copy text from anywhere on screen
-- Searchable history kept on your Mac
+- Fixed: recordings of some areas came out slightly blurred, most often on non-Retina displays
+- New: video quality setting. "Best" (HEVC) is now the default; "Most compatible" (H.264) is still there
+- New: GIF size setting, up to the recording's full size, and smoother GIFs
+- JPEG screenshots are saved at higher quality (PNG stays lossless)
+- Scrolling captures keep the display's exact colours
 
 To install, download **Glint.dmg** below and follow the steps in the [README](../../#install).
