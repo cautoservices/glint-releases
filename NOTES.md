@@ -1,9 +1,7 @@
-Sharper recordings.
+Automatic scrolling for scrolling captures.
 
-- Fixed: recordings of some areas came out slightly blurred, most often on non-Retina displays
-- New: video quality setting. "Best" (HEVC) is now the default; "Most compatible" (H.264) is still there
-- New: GIF size setting, up to the recording's full size, and smoother GIFs
-- JPEG screenshots are saved at higher quality (PNG stays lossless)
-- Scrolling captures keep the display's exact colours
+- "Scroll for Me" now opens the Accessibility setting it needs and starts by itself once that is switched on
+- Automatic scrolling works in more apps, and says so clearly when macOS is blocking it
+- Fixed: a leftover copy of the app could ask for Screen Recording at every launch
 
 To install, download **Glint.dmg** below and follow the steps in the [README](../../#install).

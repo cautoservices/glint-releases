@@ -3,6 +3,14 @@
     <channel>
         <title>Glint</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Mon, 21 Dec 2026 22:09:47 +0530</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/cautoservices/glint-releases/releases/download/v0.2.2/Glint-0.2.2.zip" length="3023365" type="application/octet-stream" sparkle:edSignature="0FjPXJ2trUPO1YYyUUaPUr8icbenk7c3z7/kKlD/pq1YPL6Tp0KPWLJoYzdea5vLgNhdCGttNPp2UWiflVktCw=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Mon, 21 Dec 2026 12:32:36 +0530</pubDate>
             <sparkle:version>3</sparkle:version>
