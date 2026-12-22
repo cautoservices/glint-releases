@@ -3,6 +3,14 @@
     <channel>
         <title>Glint</title>
         <item>
+            <title>0.2.3</title>
+            <pubDate>Mon, 21 Dec 2026 22:18:07 +0530</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/cautoservices/glint-releases/releases/download/v0.2.3/Glint-0.2.3.zip" length="3039280" type="application/octet-stream" sparkle:edSignature="x2plKs8ErW/ORgWRx0rprUyM77JJLAlCOrq4x17rcm+bd7rD94lRBB1DdhqGByeRh2OV0HioYji4YgwF/DetDQ=="/>
+        </item>
+        <item>
             <title>0.2.2</title>
             <pubDate>Mon, 21 Dec 2026 22:09:47 +0530</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/cautoservices/glint-releases/releases/download/v0.2.1/Glint-0.2.1.zip" length="3010328" type="application/octet-stream" sparkle:edSignature="x8ePrIGRw8VjVBWTZEGf87DmQ5+84ceDfY9rTCyEMyhFXd1BnIrPQjB4rSMnm7m0n0Ll2I1qlzlYneRNpgSQBA=="/>
-        </item>
-        <item>
-            <title>0.2.0</title>
-            <pubDate>Mon, 21 Dec 2026 10:42:44 +0530</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/cautoservices/glint-releases/releases/download/v0.2.0/Glint-0.2.0.zip" length="2957419" type="application/octet-stream" sparkle:edSignature="QVk3yt/pH5V0OW+KXtFuADWylF+eEPrzXWi7XQtI+j2qsBFCSD6wSesjP+IasiwnkwCn6Cv9GdIkOALhCDVzCQ=="/>
         </item>
     </channel>
 </rss>
