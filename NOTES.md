@@ -1,7 +1,8 @@
-Zoom in the editor.
+Open and annotate any picture.
 
-- New: zoom and scroll in the editor. Pinch, hold ⌘ and scroll, or use the zoom bar in the corner; ⌘+ and ⌘− zoom, ⌘0 fits the window, ⌘1 shows actual size
-- Long scrolling captures now open readable, at the window's width from the top, instead of squeezed into the window
-- Zoomed-in views of very large captures stay sharp
+- New: open pictures you already have. Choose **Open Image…** from the Glint menu, or right-click a picture in Finder and choose **Open With → Glint**
+- New: **Open Image from Clipboard** annotates whatever picture you last copied
+- Saving an opened picture makes a new file beside it, named "… annotated"; the original is left as it was
+- Phone photos open the right way up
 
 To install, download **Glint.dmg** below and follow the steps in the [README](../../#install).
