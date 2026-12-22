@@ -1,11 +1,10 @@
-Scrolling screenshots, rebuilt to be exact and to never run away.
+Smoother scrolling capture, joining several pictures into one, and the app icon.
 
-- Sharper and complete: pictures are joined at the exact pixel, taken from the middle of the area, so floating buttons, a reply box or a see-through header no longer smear or cut the result
-- A fixed side panel now appears once, instead of being repeated down the picture
-- Pages with a lot of white space or many similar lines are joined correctly; when a part cannot be placed for certain it is left out and you are told, instead of being joined in the wrong place
-- Scroll for Me now checks every step: it waits for the page to come to rest, goes back and takes smaller steps when it loses its place, and ends by itself at the bottom
-- Scroll for Me can no longer loop in one place: it gives up within a few seconds on an area that does not scroll or keeps changing
-- You can always stop it: move the mouse away, scroll yourself, click, or press any key. The pointer is no longer held in place
-- Faster: pictures are taken more often while you scroll by hand, so quick scrolling is followed better
+- Scroll for Me now glides down the page in one smooth movement instead of jumping a step at a time, and finishes a long page much sooner
+- A live preview beside the area shows the picture growing while you capture
+- Scrolling by hand is followed more closely: pictures are taken more often
+- New: **Combine Images…** in the menu joins several pictures into one, below each other or side by side. Add files, the clipboard or recent captures, drag to reorder, set a gap and a background
+- Screenshots of one page taken while scrolling are joined at the part they share, so nothing appears twice. Where no shared part is found, pictures are placed edge to edge
+- Fixed: the app showed a blank icon in Finder and in Applications
 
 To install, download **Glint.dmg** below and follow the steps in the [README](../../#install).
